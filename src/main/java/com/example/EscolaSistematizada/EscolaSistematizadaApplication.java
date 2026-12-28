@@ -1,4 +1,4 @@
-package com.example.EscolaSistematizada;
+package com.example.escolasistematizada;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

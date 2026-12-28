@@ -1,4 +1,4 @@
-package com.example.EscolaSistematizada;
+package com.example.escolasistematizada;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
